@@ -85,7 +85,7 @@ Open **index.html** in your web browser.
 * Add dark mode
 * Add downloadable resume
 
----
+-------
 
 ## 👨‍💻 Author
 
