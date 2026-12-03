@@ -12,7 +12,7 @@ A **responsive personal portfolio website** built using **HTML, CSS, and JavaScr
 
 This website acts as a **digital portfolio** where visitors can learn more about me, explore my projects, and get in touch.
 
--------
+------
 
 ## 🚀 Live Demo
 
